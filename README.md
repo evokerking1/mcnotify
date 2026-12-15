@@ -12,4 +12,13 @@ It is simple enough: every 5 minutes or so we poll Minecraft's official manifest
 - Snapshot (Bleeding edge builds aka snapshots such as 26w14a)
 - All (Both channels)
 
+### Variants
+All channels have two variants.
+
+Why variants? Because some app's might need specific metadata such as the new version and such. Whilst others just wish to know when a new version comes out not caring about the current version.
+
+- Full (Contains the previous version and the new version number)
+- Lite (Just says hey new version out with out the specifics)
+
+
 # Public URL coming soon!!!
