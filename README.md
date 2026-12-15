@@ -20,5 +20,5 @@ Why variants? Because some app's might need specific metadata such as the new ve
 - Full (Contains the previous version and the new version number)
 - Lite (Just says hey new version out with out the specifics)
 
-### The data format can be found in [./docs/format.md](at this link)
+### The data format can be found in (./docs/format.md)[at this link]
 # Public URL coming soon!!!
