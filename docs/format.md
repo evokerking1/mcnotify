@@ -6,7 +6,7 @@
   "data": {
     "id": "{randomUuid}",
     "channel": "{currentChannel}"
-    "versionNumber": "{newVersionNumber"},
+    "versionNumber": "{newVersionNumber}",
     "previousVersion": "{previousVersionNumber}"
   }
 }
