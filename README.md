@@ -8,7 +8,7 @@ It is simple enough: every 5 minutes or so we poll Minecraft's official manifest
 ## Channels
 ### There are 3 available release channels (or types)
 
-- Stable (new stable version such as 26.4, 1.21.11, or 1.20.1
+- Stable (new stable version such as 26.4, 1.21.11, or 1.20.1)
 - Snapshot (Bleeding edge builds aka snapshots such as 26w14a)
 - All (Both channels)
 
