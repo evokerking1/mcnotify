@@ -7,7 +7,7 @@
   "timestamp": "{timestamp}",
   "data": {
     "id": "{randomUuid}",
-    "channel": "{currentChannel}"
+    "channel": "{currentChannel}",
     "versionNumber": "{newVersionNumber}",
     "previousVersion": "{previousVersionNumber}"
   }
