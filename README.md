@@ -3,7 +3,7 @@ A simple way using webhooks to detect if a new mc version has released to trigge
 
 ## How does this work??!?!?!???
 
-It is simple enough: every 5 minutes or so we poll Minecraft's official manifest v2 endpoint and compare it with a version from 5 minutes ago, if there is a new ntry then we fire an event through webhooks to your application
+It is simple enough: every 5 minutes or so we poll Minecraft's official manifest v2 endpoint and compare it with a version from 5 minutes ago, if there is a new entry then we fire an event through webhooks to your application
 
 ## Channels
 ### There are 3 available release channels (or types)
