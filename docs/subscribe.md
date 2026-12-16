@@ -1,6 +1,6 @@
 # The subscription system
 
-For the service to know of your app's existence, then send a request to /api/v1/subscribe/new?webhook=<yourwebhookurl>&channel=<channel>&<variant>. It should return a 200 oK response
+For the service to know of your app's existence, then send a request to /api/v1/subscribe/new?webhook={yourwebhookurl}&channel={channel}&{variant}. It should return a 200 oK response
 alongside a field called uuid
 
 ### YOU MUST SAVE THE UUID, OR ELSE MCNOTIFY WILL PURGE YOUR WEBHOOK WITHOUT WARNING UNLESS YOU PING THE SERVICE EVERY SO OFTEN
@@ -17,7 +17,7 @@ Example response:
 
 ## Update
 
-Every so often send a request to /api/v1/subscribe/ping?uuid=<youruuidprovidedfromtheaboveresponse>
+Every so often send a request to /api/v1/subscribe/ping?uuid={youruuidprovidedfromtheaboveresponse}
 
 Example response
 ```json
@@ -29,6 +29,6 @@ Example response
 
 # Unsubscribing
 
-## As your app shuts down, please send a request to /api/v1/subscribe/unsubscribe?uuid="<your uuid>"
+## As your app shuts down, please send a request to /api/v1/subscribe/unsubscribe?uuid={your uuid}
 
 ### This is to help reduce unneeded attempts to deliver notifications to your server/service
