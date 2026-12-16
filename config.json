@@ -1,0 +1,14 @@
+{
+  "db": {
+    "_comment": "Either sqlite or postgres",
+    "backend": "PLACeHOLDER",
+
+    "postgres": {
+      "_comment": "Enter a connection string, still needs to be fleshed out more"
+    },
+
+    "sqlite": {
+      "file": "file:local.db"
+    }
+  }
+}
