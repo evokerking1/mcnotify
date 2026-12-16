@@ -39,6 +39,7 @@ export enum DbBackend {
 declare module "../config.json" {
   const value: import("./config.d").Config;
   export const dbConfig: import("./config.d").dbConfig;
+  export const webConfig: import("./config.d").WebConfig;
 
   export default value;
 }
