@@ -16,6 +16,10 @@ export interface SqliteConfig {
   file: string
 }
 
+export interface WebConfig {
+  port: number
+}
+
 export interface dbConfig {
   backend: DbBackend,
   postgres: PostgresConfig,
@@ -23,7 +27,8 @@ export interface dbConfig {
 }
 
 export interface Config {
-  db: dbConfig;
+  db: dbConfig,
+  web: WebConfig
 }
 
 export enum DbBackend {

@@ -10,5 +10,8 @@
     "sqlite": {
       "file": "file:local.db"
     }
+  },
+  "web": {
+    "port": 3000
   }
 }
