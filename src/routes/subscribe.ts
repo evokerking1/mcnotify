@@ -61,13 +61,13 @@ export class SubscribeController {
     }
 
     if (!(await this.database.updateLastSeen(uuid))) {
-      throw new NotFoundException('Subscription not found');
+      throw new NotFoundException('Subscription not found, did you properly send the uuid??');
     }
 
     return { status: '200', uuid };
   }
 
-  @Get('unsubscribe')
+  @Get(['unsubscribe', 'delete'])
   async unsubscribe(@Query('uuid') uuid?: string) {
     if (!uuid) {
       throw new BadRequestException('A subscription UUID is required');
