@@ -13,5 +13,10 @@
   },
   "web": {
     "port": 8082
+  },
+  "queue": {
+    "url": "<PLACeHOLDER>",
+    "username": "<PLACeHOLDER>",
+    "password": "<PLACeHOLDER>"
   }
 }
