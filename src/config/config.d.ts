@@ -26,9 +26,16 @@ export interface dbConfig {
   sqlite: SqliteConfig
 }
 
+export interface queueConfig {
+  url: String,
+  username: String,
+  password: String
+}
+
 export interface Config {
   db: dbConfig,
-  web: WebConfig
+  web: WebConfig,
+  queue: queueConfig
 }
 
 export enum DbBackend {
@@ -40,6 +47,7 @@ declare module "../config.json" {
   const value: import("./config.d").Config;
   export const dbConfig: import("./config.d").dbConfig;
   export const webConfig: import("./config.d").WebConfig;
+  export const queueConfig: import("./config.d").queueConfig
 
   export default value;
 }
