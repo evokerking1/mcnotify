@@ -1,7 +1,7 @@
 import { drizzle } from 'drizzle-orm/libsql';
 import { eq } from 'drizzle-orm';
 import { DatabaseService } from './db.js';
-import { ChannelType, VariantType } from './Enums.js';
+import { ChannelType, VariantType } from './enums.js';
 import { webhooksTable } from './db/schema.js';
 
 describe('DatabaseService', () => {

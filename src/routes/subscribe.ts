@@ -5,7 +5,7 @@ import {
   NotFoundException,
   Query,
 } from '@nestjs/common';
-import { ChannelType, VariantType } from '../Enums.js';
+import { ChannelType, VariantType } from '../enums.js';
 import { DatabaseService } from '../db.js';
 
 @Controller('api/v1/subscribe')

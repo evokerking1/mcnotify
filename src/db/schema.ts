@@ -1,6 +1,6 @@
 import { int, sqliteTable, text } from 'drizzle-orm/sqlite-core';
 
-import { ChannelType, VariantType } from '../Enums.js';
+import { ChannelType, VariantType } from '../enums.js';
 
 import { v4 as uuidv4 } from 'uuid';
 

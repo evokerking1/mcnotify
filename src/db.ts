@@ -2,7 +2,7 @@ import { Injectable, OnModuleInit } from '@nestjs/common';
 import { InjectDrizzle } from '@nestjs/drizzle';
 import { eq, sql } from 'drizzle-orm';
 import type { LibSQLDatabase } from 'drizzle-orm/libsql';
-import { ChannelType, VariantType } from './Enums.js';
+import { ChannelType, VariantType } from './enums.js';
 import { webhooksTable } from './db/schema.js';
 
 type Webhook = typeof webhooksTable.$inferSelect;
